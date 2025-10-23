@@ -34,7 +34,7 @@ public class RunIntake extends Command {
   // Called every time the scheduler runs while the command is scheduled.
   @Override
   public void execute() {
-    // When called run the intake motors at the given speeds
+    // When called runs the intake motors at the given speeds
     m_subsystem.runAlgeeMotors(algeeSpeed);
     m_subsystem.runCoralMotors(coralSpeed);
   }
